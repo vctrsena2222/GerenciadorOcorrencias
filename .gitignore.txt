@@ -1,0 +1,35 @@
+
+# Diretórios de compilação
+build/
+cmake-build-*/
+
+# Arquivos gerados pelo CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Configurações pessoais do Qt Creator
+*.user
+*.user.*
+.qtc_clangd/
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos compilados
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+

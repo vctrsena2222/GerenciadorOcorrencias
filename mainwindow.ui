@@ -1,0 +1,858 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1280</width>
+    <height>800</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1100</width>
+    <height>700</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Gestão de Ocorrências - v1.0.0</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">
+QWidget#centralwidget {
+    background-color: #F3F5F8;
+}
+    </string>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayoutPrincipal">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QFrame" name="frameMenuLateral">
+      <property name="minimumSize">
+       <size>
+        <width>220</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>220</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+QFrame#frameMenuLateral {
+    background-color: #17243A;
+    border: none;
+}
+
+QPushButton {
+    background-color: transparent;
+    color: #D5DFEC;
+    border: none;
+    border-radius: 8px;
+    text-align: left;
+    padding: 12px;
+    font-size: 13px;
+}
+
+QPushButton:hover {
+    background-color: #263954;
+    color: white;
+}
+
+QPushButton#btnInicio {
+    background-color: #2B4261;
+    color: white;
+    font-weight: bold;
+}
+       </string>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayoutMenu">
+       <property name="spacing">
+        <number>12</number>
+       </property>
+       <property name="leftMargin">
+        <number>18</number>
+       </property>
+       <property name="topMargin">
+        <number>28</number>
+       </property>
+       <property name="rightMargin">
+        <number>18</number>
+       </property>
+       <property name="bottomMargin">
+        <number>20</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="lblLogo">
+         <property name="styleSheet">
+          <string notr="true">
+color: #69B5FF;
+font-size: 25px;
+font-weight: bold;
+          </string>
+         </property>
+         <property name="text">
+          <string>◈ LOGÍSTICA</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="lblNomeSistema">
+         <property name="styleSheet">
+          <string notr="true">
+color: white;
+font-size: 17px;
+font-weight: bold;
+          </string>
+         </property>
+         <property name="text">
+          <string>Gestão de Ocorrências</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="lblSubtituloMenu">
+         <property name="styleSheet">
+          <string notr="true">
+color: #91A1B6;
+font-size: 11px;
+          </string>
+         </property>
+         <property name="text">
+          <string>TRANSPORTE E LOGÍSTICA</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="spacerMenuSuperior">
+         <property name="orientation">
+          <enum>Qt::Orientation::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>35</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnInicio">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>44</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>⌂   Início</string>
+         </property>
+         <property name="flat">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnMinhasSolicitacoes">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>44</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>▤   Minhas Solicitações</string>
+         </property>
+         <property name="flat">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnRelatorios">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>44</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>▥   Relatórios</string>
+         </property>
+         <property name="flat">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnConfiguracoes">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>44</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>⚙   Configurações</string>
+         </property>
+         <property name="flat">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnSobre">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>44</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>ⓘ   Sobre</string>
+         </property>
+         <property name="flat">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="spacerMenuInferior">
+         <property name="orientation">
+          <enum>Qt::Orientation::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>100</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QFrame" name="frameStatusBanco">
+         <property name="styleSheet">
+          <string notr="true">
+QFrame#frameStatusBanco {
+    background-color: #20334F;
+    border-radius: 8px;
+}
+          </string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayoutStatus">
+          <property name="leftMargin">
+           <number>10</number>
+          </property>
+          <property name="topMargin">
+           <number>12</number>
+          </property>
+          <property name="rightMargin">
+           <number>10</number>
+          </property>
+          <property name="bottomMargin">
+           <number>12</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="lblStatusBanco">
+            <property name="styleSheet">
+             <string notr="true">
+color: #AFC3D9;
+font-size: 11px;
+             </string>
+            </property>
+            <property name="text">
+             <string>Banco de dados local</string>
+            </property>
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="lblVersaoSistema">
+            <property name="styleSheet">
+             <string notr="true">
+color: #91A1B6;
+font-size: 10px;
+             </string>
+            </property>
+            <property name="text">
+             <string>Versão 1.0.0</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QFrame" name="frameConteudo">
+      <property name="styleSheet">
+       <string notr="true">
+QFrame#frameConteudo {
+    background-color: #F3F5F8;
+    border: none;
+}
+       </string>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayoutConteudo">
+       <property name="spacing">
+        <number>16</number>
+       </property>
+       <property name="leftMargin">
+        <number>28</number>
+       </property>
+       <property name="topMargin">
+        <number>24</number>
+       </property>
+       <property name="rightMargin">
+        <number>28</number>
+       </property>
+       <property name="bottomMargin">
+        <number>20</number>
+       </property>
+       <item>
+        <widget class="QFrame" name="frameCabecalho">
+         <property name="styleSheet">
+          <string notr="true">
+QFrame#frameCabecalho {
+    background-color: transparent;
+    border: none;
+}
+          </string>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayoutCabecalho">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayoutTitulo">
+            <item>
+             <widget class="QLabel" name="lblTitulo">
+              <property name="styleSheet">
+               <string notr="true">
+color: #253247;
+font-size: 24px;
+font-weight: bold;
+               </string>
+              </property>
+              <property name="text">
+               <string>Bem-vindo(a)!</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblDescricaoDashboard">
+              <property name="styleSheet">
+               <string notr="true">
+color: #758196;
+font-size: 12px;
+               </string>
+              </property>
+              <property name="text">
+               <string>Gerencie e acompanhe suas ocorrências.</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <spacer name="spacerCabecalho">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="lblIdentificacaoPainel">
+            <property name="styleSheet">
+             <string notr="true">
+background-color: #E5EDF7;
+color: #35628F;
+border-radius: 8px;
+padding: 9px;
+font-size: 11px;
+font-weight: bold;
+             </string>
+            </property>
+            <property name="text">
+             <string>PAINEL PRINCIPAL</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="frameAcoes">
+         <layout class="QHBoxLayout" name="horizontalLayoutAcoes">
+          <property name="spacing">
+           <number>14</number>
+          </property>
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QPushButton" name="ButtonNovaSolicitacao">
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>110</height>
+             </size>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">
+QPushButton {
+    background-color: #2878D0;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    text-align: left;
+    padding: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #1F66B5;
+}
+             </string>
+            </property>
+            <property name="text">
+             <string>＋  Nova Solicitação
+Cadastrar uma nova ocorrência</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="ButtonSoliciAbertas">
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>110</height>
+             </size>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">
+QPushButton {
+    background-color: #218A70;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    text-align: left;
+    padding: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #18745E;
+}
+             </string>
+            </property>
+            <property name="text">
+             <string>▤  Solicitações Abertas
+Consultar ocorrências registradas</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="frameIndicadores">
+         <property name="styleSheet">
+          <string notr="true">
+QFrame#cardAbertas,
+QFrame#cardPendentes,
+QFrame#cardConcluidas,
+QFrame#cardEmAnalise {
+    background-color: white;
+    border: 1px solid #E2E7EE;
+    border-radius: 10px;
+}
+
+QLabel[class=&quot;tituloIndicador&quot;] {
+    color: #758196;
+    font-size: 11px;
+}
+
+QLabel[class=&quot;valorIndicador&quot;] {
+    color: #253247;
+    font-size: 26px;
+    font-weight: bold;
+}
+          </string>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayoutIndicadores">
+          <property name="spacing">
+           <number>12</number>
+          </property>
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QFrame" name="cardAbertas">
+            <layout class="QVBoxLayout" name="verticalLayoutAbertas">
+             <property name="leftMargin">
+              <number>14</number>
+             </property>
+             <property name="topMargin">
+              <number>15</number>
+             </property>
+             <property name="rightMargin">
+              <number>14</number>
+             </property>
+             <property name="bottomMargin">
+              <number>15</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="lblTituloAbertas">
+               <property name="styleSheet">
+                <string notr="true">color: #758196; font-size: 11px;</string>
+               </property>
+               <property name="text">
+                <string>ABERTAS</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblValorAbertas">
+               <property name="styleSheet">
+                <string notr="true">color: #2878D0; font-size: 26px; font-weight: bold;</string>
+               </property>
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="cardPendentes">
+            <layout class="QVBoxLayout" name="verticalLayoutPendentes">
+             <property name="leftMargin">
+              <number>14</number>
+             </property>
+             <property name="topMargin">
+              <number>15</number>
+             </property>
+             <property name="rightMargin">
+              <number>14</number>
+             </property>
+             <property name="bottomMargin">
+              <number>15</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="lblTituloPendentes">
+               <property name="styleSheet">
+                <string notr="true">color: #758196; font-size: 11px;</string>
+               </property>
+               <property name="text">
+                <string>PENDENTES</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblValorPendentes">
+               <property name="styleSheet">
+                <string notr="true">color: #D69A28; font-size: 26px; font-weight: bold;</string>
+               </property>
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="cardConcluidas">
+            <layout class="QVBoxLayout" name="verticalLayoutConcluidas">
+             <property name="leftMargin">
+              <number>14</number>
+             </property>
+             <property name="topMargin">
+              <number>15</number>
+             </property>
+             <property name="rightMargin">
+              <number>14</number>
+             </property>
+             <property name="bottomMargin">
+              <number>15</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="lblTituloConcluidas">
+               <property name="styleSheet">
+                <string notr="true">color: #758196; font-size: 11px;</string>
+               </property>
+               <property name="text">
+                <string>CONCLUÍDAS</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblValorConcluidas">
+               <property name="styleSheet">
+                <string notr="true">color: #218A70; font-size: 26px; font-weight: bold;</string>
+               </property>
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="cardEmAnalise">
+            <layout class="QVBoxLayout" name="verticalLayoutEmAnalise">
+             <property name="leftMargin">
+              <number>14</number>
+             </property>
+             <property name="topMargin">
+              <number>15</number>
+             </property>
+             <property name="rightMargin">
+              <number>14</number>
+             </property>
+             <property name="bottomMargin">
+              <number>15</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="lblTituloEmAnalise">
+               <property name="styleSheet">
+                <string notr="true">color: #758196; font-size: 11px;</string>
+               </property>
+               <property name="text">
+                <string>EM ANÁLISE</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblValorEmAnalise">
+               <property name="styleSheet">
+                <string notr="true">color: #815BC0; font-size: 26px; font-weight: bold;</string>
+               </property>
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="frameTabela">
+         <property name="styleSheet">
+          <string notr="true">
+QFrame#frameTabela {
+    background-color: white;
+    border: 1px solid #E2E7EE;
+    border-radius: 10px;
+}
+          </string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayoutTabela">
+          <property name="spacing">
+           <number>12</number>
+          </property>
+          <property name="leftMargin">
+           <number>16</number>
+          </property>
+          <property name="topMargin">
+           <number>16</number>
+          </property>
+          <property name="rightMargin">
+           <number>16</number>
+          </property>
+          <property name="bottomMargin">
+           <number>16</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="lblSolicitacoesRecentes">
+            <property name="styleSheet">
+             <string notr="true">
+color: #253247;
+font-size: 16px;
+font-weight: bold;
+             </string>
+            </property>
+            <property name="text">
+             <string>Solicitações Recentes</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QTableWidget" name="tabelaOcorrencias">
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>180</height>
+             </size>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">
+QTableWidget {
+    background-color: white;
+    alternate-background-color: #F7F9FC;
+    color: #354256;
+    border: none;
+    gridline-color: #E8EDF3;
+    selection-background-color: #DCEBFA;
+    selection-color: #253247;
+    font-size: 11px;
+}
+
+QHeaderView::section {
+    background-color: #F3F6FA;
+    color: #647287;
+    border: none;
+    border-bottom: 1px solid #E2E7EE;
+    padding: 9px;
+    font-weight: bold;
+    font-size: 10px;
+}
+             </string>
+            </property>
+            <property name="editTriggers">
+             <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+            </property>
+            <property name="alternatingRowColors">
+             <bool>true</bool>
+            </property>
+            <property name="selectionBehavior">
+             <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+            </property>
+            <property name="showGrid">
+             <bool>false</bool>
+            </property>
+            <property name="rowCount">
+             <number>0</number>
+            </property>
+            <property name="columnCount">
+             <number>8</number>
+            </property>
+            <column>
+             <property name="text">
+              <string>Número</string>
+             </property>
+             <property name="foreground">
+              <brush brushstyle="NoBrush">
+               <color alpha="255">
+                <red>0</red>
+                <green>85</green>
+                <blue>255</blue>
+               </color>
+              </brush>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>Nota Fiscal</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>Tipo de Ocorrência</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>Filial Origem</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>Filial Destino</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>Data</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>Status</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>Descrição</string>
+             </property>
+            </column>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>NovaSolicitacao</class>
+ <widget class="QDialog" name="NovaSolicitacao">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>460</width>
+    <height>350</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Nova Solicitação</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <layout class="QFormLayout" name="formLayout">
+     <item row="0" column="0">
+      <widget class="QLabel" name="labelNF">
+       <property name="text">
+        <string>Número da NF:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="campoNF"/>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="labelOrigem">
+       <property name="text">
+        <string>Filial de origem:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QComboBox" name="comboOrigem">
+       <item>
+        <property name="text">
+         <string>Selecione a filial</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Joinville</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Curitiba</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Blumenau</string>
+        </property>
+       </item>
+      </widget>
+     </item>
+     <item row="4" column="0">
+      <widget class="QLabel" name="labelTipo">
+       <property name="text">
+        <string>Tipo de ocorrência:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QComboBox" name="comboTipo">
+       <property name="editable">
+        <bool>false</bool>
+       </property>
+       <property name="currentText">
+        <string>Selecione o tipo</string>
+       </property>
+       <item>
+        <property name="text">
+         <string>Selecione o tipo</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Avaria</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Extravio</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Inversão</string>
+        </property>
+       </item>
+      </widget>
+     </item>
+     <item row="6" column="0">
+      <widget class="QLabel" name="labelData">
+       <property name="text">
+        <string>Data da ocorrência:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="6" column="1">
+      <widget class="QDateEdit" name="dataOcorrencia">
+       <property name="displayFormat">
+        <string>dd/MM/yyyy</string>
+       </property>
+       <property name="calendarPopup">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QComboBox" name="comboDestino">
+       <item>
+        <property name="text">
+         <string>Selecione a filial</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Joinville</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Curitiba</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Blumenau</string>
+        </property>
+       </item>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="labelDestino">
+       <property name="text">
+        <string>Filial de destino:</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Orientation::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="buttonCancelar">
+       <property name="text">
+        <string>Cancelar</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="buttonSalvar">
+       <property name="text">
+        <string>Salvar</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
