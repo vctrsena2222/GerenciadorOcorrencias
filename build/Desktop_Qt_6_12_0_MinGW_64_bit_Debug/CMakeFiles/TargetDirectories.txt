@@ -1,9 +1,0 @@
-C:/Users/vctrs/OneDrive/Documentos/projetoQT/GerenciadorOcorrencias/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/GerenciadorOcorrencias.dir
-C:/Users/vctrs/OneDrive/Documentos/projetoQT/GerenciadorOcorrencias/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
-C:/Users/vctrs/OneDrive/Documentos/projetoQT/GerenciadorOcorrencias/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
-C:/Users/vctrs/OneDrive/Documentos/projetoQT/GerenciadorOcorrencias/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/list_install_components.dir
-C:/Users/vctrs/OneDrive/Documentos/projetoQT/GerenciadorOcorrencias/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install.dir
-C:/Users/vctrs/OneDrive/Documentos/projetoQT/GerenciadorOcorrencias/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install/local.dir
-C:/Users/vctrs/OneDrive/Documentos/projetoQT/GerenciadorOcorrencias/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install/strip.dir
-C:/Users/vctrs/OneDrive/Documentos/projetoQT/GerenciadorOcorrencias/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/GerenciadorOcorrencias_autogen_timestamp_deps.dir
-C:/Users/vctrs/OneDrive/Documentos/projetoQT/GerenciadorOcorrencias/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/GerenciadorOcorrencias_autogen.dir
